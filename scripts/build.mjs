@@ -6,6 +6,7 @@ for (const [path, file, type] of [
   ['/', 'index.html', 'text/html; charset=utf-8'],
   ['/style.css', 'style.css', 'text/css; charset=utf-8'],
   ['/app.js', 'app.js', 'text/javascript; charset=utf-8'],
+  ['/gibs.js', 'gibs.js', 'text/javascript; charset=utf-8'],
 ]) assets[path] = { body: await readFile(new URL(`web/${file}`, root), 'utf8'), type };
 const worker = await readFile(new URL('worker/index.js', root), 'utf8');
 await rm(new URL('dist/', root), { recursive: true, force: true });

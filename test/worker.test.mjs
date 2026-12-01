@@ -8,7 +8,7 @@ const request = path => new Request(new URL(path, 'https://atlas.example.com'));
 const valid = '/api/aerial?bbox=-47,-16,-46.9,-15.9';
 
 test('entrega a interface, seus recursos e HEAD; rejeita rotas e métodos desconhecidos', async () => {
-  for (const [path, type] of [['/', 'text/html'], ['/app.js', 'text/javascript'], ['/style.css', 'text/css']]) {
+  for (const [path, type] of [['/', 'text/html'], ['/app.js', 'text/javascript'], ['/gibs.js', 'text/javascript'], ['/style.css', 'text/css']]) {
     const response = await worker.fetch(request(path));
     assert.equal(response.status, 200);
     assert.ok(response.headers.get('content-type').startsWith(type));

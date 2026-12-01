@@ -15,5 +15,7 @@ A autoria e a licença do Atlas View não abrangem as bibliotecas, fontes e imag
 - **Esri World Imagery:** Esri, Vantor, Earthstar Geographics e GIS User Community, conforme a atribuição do serviço. [Termos do item](https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9). A visualização online não autoriza exportar blocos ou redistribuir as imagens.
 - **Esri Wayback:** [acervo histórico da Esri](https://livingatlas.arcgis.com/wayback/). Consulte os créditos e termos do item correspondente à versão escolhida.
 - **OpenAerialMap / Open Imagery Network:** [catálogo e documentação](https://docs.openaerialmap.org/), com imagens atribuídas aos respectivos produtores. O catálogo informa CC BY 4.0; confira também os metadados do levantamento selecionado.
+- **GOES-Leste / ABI:** GeoColor de NOAA e CIRA (Colorado State University). Canal infravermelho de NOAA, via NASA SPoRT. Ambas as camadas são servidas pelo [NASA EOSDIS GIBS](https://nasa-gibs.github.io/gibs-api-docs/). [Crédito oficial do GeoColor](https://www.star.nesdis.noaa.gov/GOES/fulldisk_band.php?band=GEOCOLOR&length=12&sat=G19).
+- **NOAA-21 / VIIRS:** mosaicos de reflectância corrigida em cor natural servidos pelo [NASA EOSDIS GIBS](https://nasa-gibs.github.io/gibs-api-docs/).
 
 Este repositório não inclui cenas de satélite, levantamentos aéreos, bancos de imagens nem autorização para reutilizar dados além dos termos dos respectivos provedores.

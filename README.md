@@ -22,6 +22,8 @@ Explorador de imagens de satélite e aéreas para consultar uma localização, c
 | Esri World Imagery | Mosaico contínuo | Resolução e captura variam; os metadados consultados se referem ao centro do mapa na escala atual. |
 | Esri Wayback | Histórico de mosaicos | A data de publicação da versão não equivale à data de captura das imagens. |
 | OpenAerialMap | Levantamentos aéreos e de drones | Cobertura localizada e atualização irregular; captura e resolução declaradas pelos produtores. |
+| GOES-Leste / ABI, via NASA GIBS | GeoColor e infravermelho, aprox. 1–2 km | Quadros meteorológicos com intervalo de 10 minutos e atraso de publicação. |
+| NOAA-21 / VIIRS, via NASA GIBS | Cor natural, 375 m | Mosaico diário com lacunas onde a passagem ainda não foi publicada. |
 
 A opção de busca combinada reúne CBERS, Sentinel-2 e Landsat. Os demais acervos são consultados individualmente. Cenas nubladas continuam disponíveis.
 
@@ -81,6 +83,12 @@ O servidor Node incluído é voltado ao desenvolvimento e à verificação local
 4. Selecione uma captura ou versão histórica e navegue no mapa.
 
 As coordenadas iniciais apontam para Brasília como referência geográfica pública. A entrada de coordenadas é limitada ao Brasil e áreas próximas. As buscas aceitam áreas de até 5 graus por eixo. Ampliação de zoom não aumenta a resolução original da imagem.
+
+### Monitoramento recente
+
+Escolha GOES-Leste ou NOAA-21 na lista de fontes e clique em **Ver imagem recente**. O Atlas View verifica se há imagem no centro da área antes de escolher o quadro. Para o GOES, a hora da captura aparece no horário de Brasília e a aba ativa consulta novos quadros a cada 5 minutos. A data do VIIRS identifica o mosaico diário.
+
+As camadas são destinadas à observação regional. Para detalhes locais, compare também com as cenas CBERS-4A, Sentinel-2 ou Landsat. O navegador consulta os blocos Web Mercator do [NASA GIBS](https://nasa-gibs.github.io/gibs-api-docs/access-basics/) diretamente.
 
 ## Desenvolvimento e verificação
 
